@@ -68,7 +68,8 @@
   },
   "pnpm": {
     "overrides": {
-      "glob@10.4.5>minimatch": "9.0.7"
+      "glob@10.4.5>minimatch": "9.0.7",
+      "foreground-child@3.3.1>cross-spawn": "7.1.0"
     }
   }
 }
